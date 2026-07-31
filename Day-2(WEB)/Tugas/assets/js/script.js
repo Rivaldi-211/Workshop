@@ -1,12 +1,11 @@
 /* =========================================
-   Kelas Web Deployment — Interactive JavaScript
+   Kelas Web Deployment — Script
    FIKOM UMI & IC-Lab
    ========================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
-    // ==========================================
-    // 1. MOBILE MENU TOGGLE
-    // ==========================================
+
+    // 1. Mobile menu
     const menuToggle = document.getElementById('menu-toggle');
     const navMenu = document.getElementById('nav-menu');
 
@@ -18,7 +17,6 @@ document.addEventListener('DOMContentLoaded', () => {
             document.body.style.overflow = isOpen ? 'hidden' : '';
         });
 
-        // Close menu when a link is clicked
         navMenu.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('open');
@@ -28,7 +26,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        // Close menu on Escape key
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && navMenu.classList.contains('open')) {
                 navMenu.classList.remove('open');
@@ -40,33 +37,31 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // ==========================================
-    // 2. HEADER SCROLL EFFECT
-    // ==========================================
+    // 2. Header scroll
     const header = document.getElementById('site-header');
 
     if (header) {
-        const handleScroll = () => {
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
+        let ticking = false;
+        const onScroll = () => {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    header.classList.toggle('scrolled', window.scrollY > 40);
+                    ticking = false;
+                });
+                ticking = true;
             }
         };
-
-        window.addEventListener('scroll', handleScroll, { passive: true });
-        handleScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
     }
 
-    // ==========================================
-    // 3. REGISTRATION FORM HANDLER
-    // ==========================================
-    const registrationForm = document.getElementById('registration-form');
+    // 3. Registration form
+    const form = document.getElementById('registration-form');
     const toast = document.getElementById('toast');
-    const toastMessage = document.getElementById('toast-message');
+    const toastMsg = document.getElementById('toast-message');
 
-    if (registrationForm) {
-        registrationForm.addEventListener('submit', (e) => {
+    if (form) {
+        form.addEventListener('submit', (e) => {
             e.preventDefault();
 
             const nama = document.getElementById('nama-lengkap').value.trim();
@@ -75,144 +70,96 @@ document.addEventListener('DOMContentLoaded', () => {
             const prodi = document.getElementById('prodi-select');
             const prodiText = prodi.options[prodi.selectedIndex]?.text || '';
 
-            // Validate NIM (8-15 digits)
             if (!/^[0-9]{8,15}$/.test(nim)) {
-                showToast('⚠️ NIM harus berupa angka 8–15 digit.', 'warning');
+                showToast('NIM harus angka 8–15 digit.', 'warning');
                 return;
             }
 
             if (nama && nim && email && prodi.value) {
                 showToast(
-                    `✅ Pendaftaran berhasil!\n${nama} (${nim}) — ${prodiText}\nKami akan mengirim informasi lebih lanjut ke ${email}.`,
+                    `Pendaftaran berhasil! ${nama} (${nim}) — ${prodiText}. Info lanjut dikirim ke ${email}.`,
                     'success'
                 );
-                registrationForm.reset();
+                form.reset();
             }
         });
     }
 
     function showToast(message, type = 'success') {
-        if (!toast || !toastMessage) return;
+        if (!toast || !toastMsg) return;
 
-        toastMessage.textContent = message;
+        toastMsg.textContent = message;
         toast.hidden = false;
-        toast.style.background = type === 'warning' ? '#f59e0b' : '#22c55e';
-        toast.style.color = type === 'warning' ? '#0b0f19' : 'white';
+        toast.style.background = type === 'warning' ? '#e8a317' : '#34c759';
+        toast.style.color = type === 'warning' ? '#0c0f17' : '#fff';
 
         void toast.offsetWidth;
         toast.classList.add('show');
 
         setTimeout(() => {
             toast.classList.remove('show');
-            setTimeout(() => {
-                toast.hidden = true;
-            }, 300);
-        }, 5000);
+            setTimeout(() => { toast.hidden = true; }, 250);
+        }, 4000);
     }
 
-    // ==========================================
-    // 4. SCROLL-TRIGGERED ANIMATIONS
-    // ==========================================
-    const animateElements = () => {
-        const selectors = [
-            '.feature-card',
-            '.module-card',
-            '.faq-item',
-            '.registration-card',
-            '.stats-bar',
-            '.section-header'
-        ];
+    // 4. Scroll-triggered animations — simple, no stagger cascade
+    const animTargets = document.querySelectorAll(
+        '.feature-card, .module-card, .faq-item, .registration-card, .stats-bar, .section-header'
+    );
 
-        const elements = document.querySelectorAll(selectors.join(', '));
+    animTargets.forEach(el => el.classList.add('animate-on-scroll'));
 
-        elements.forEach(el => {
-            if (!el.classList.contains('animate-on-scroll')) {
-                el.classList.add('animate-on-scroll');
-            }
-        });
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.15, rootMargin: '0px 0px -30px 0px' }
+    );
 
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const parent = entry.target.parentElement;
-                        if (parent) {
-                            const siblings = Array.from(parent.children).filter(
-                                child => child.classList.contains('animate-on-scroll')
-                            );
-                            const index = siblings.indexOf(entry.target);
-                            const delay = index * 100;
+    animTargets.forEach(el => observer.observe(el));
 
-                            setTimeout(() => {
-                                entry.target.classList.add('visible');
-                            }, delay);
-                        } else {
-                            entry.target.classList.add('visible');
-                        }
-
-                        observer.unobserve(entry.target);
-                    }
-                });
-            },
-            {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            }
-        );
-
-        elements.forEach(el => observer.observe(el));
-    };
-
-    animateElements();
-
-    // ==========================================
-    // 5. ACTIVE NAV LINK ON SCROLL
-    // ==========================================
+    // 5. Active nav link on scroll
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-link:not(.nav-cta)');
 
     if (sections.length && navLinks.length) {
-        const sectionObserver = new IntersectionObserver(
+        const navObserver = new IntersectionObserver(
             (entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
+                        const id = entry.target.id;
                         navLinks.forEach(link => {
-                            link.classList.toggle('active',
-                                link.getAttribute('href') === `#${id}`
-                            );
+                            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
                         });
                     }
                 });
             },
             {
                 threshold: 0.3,
-                rootMargin: `-${parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-height')) || 72}px 0px 0px 0px`
+                rootMargin: `-${parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 64}px 0px 0px 0px`
             }
         );
 
-        sections.forEach(section => sectionObserver.observe(section));
+        sections.forEach(s => navObserver.observe(s));
     }
 
-    // ==========================================
-    // 6. SMOOTH SCROLL FOR ANCHOR LINKS
-    // ==========================================
+    // 6. Smooth scroll
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
+            const id = this.getAttribute('href');
+            if (id === '#') return;
 
-            const target = document.querySelector(targetId);
+            const target = document.querySelector(id);
             if (target) {
                 e.preventDefault();
-                const headerHeight = parseInt(
-                    getComputedStyle(document.documentElement).getPropertyValue('--header-height')
-                ) || 72;
-
-                const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight;
-
+                const h = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 64;
                 window.scrollTo({
-                    top: targetPosition,
+                    top: target.getBoundingClientRect().top + window.scrollY - h,
                     behavior: 'smooth'
                 });
             }

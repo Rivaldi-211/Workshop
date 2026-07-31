@@ -2,7 +2,6 @@
 <html lang="id">
 
 <head>
-    <!-- ====== BASIC META TAGS ====== -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kelas Web Deployment — FIKOM UMI & IC-Lab Makassar</title>
@@ -12,10 +11,10 @@
         content="kelas web deployment, FIKOM UMI, IC-Lab UMI, praktikum deployment, Vercel, Netlify, VPS Linux, Docker, Nginx, CI/CD, Universitas Muslim Indonesia, Makassar" />
     <meta name="author" content="FIKOM UMI & IC-Lab" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-    <meta name="theme-color" content="#f59e0b" />
+    <meta name="theme-color" content="#e8a317" />
     <link rel="canonical" href="https://webdeploy.fikom-umi.ac.id/" />
 
-    <!-- ====== OPEN GRAPH (Facebook, WhatsApp, LinkedIn) ====== -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:site_name" content="Kelas Web Deployment — FIKOM UMI" />
@@ -27,14 +26,14 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:url" content="https://webdeploy.fikom-umi.ac.id/" />
 
-    <!-- ====== TWITTER CARD ====== -->
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Kelas Web Deployment — FIKOM UMI & IC-Lab" />
     <meta name="twitter:description"
-        content="Kuasai deployment web modern: Vercel, Netlify, VPS Linux, Docker, Nginx, SSL, dan CI/CD GitHub Actions. Kelas praktikum resmi FIKOM UMI." />
+        content="Praktikum deployment web: Vercel, Netlify, VPS Linux, Docker, Nginx, SSL, dan CI/CD GitHub Actions." />
     <meta name="twitter:image" content="/assets/images/og-banner.png" />
 
-    <!-- ====== STRUCTURED DATA (JSON-LD) ====== -->
+    <!-- Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -124,22 +123,19 @@
     }
     </script>
 
-    <!-- ====== GOOGLE FONTS ====== -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet" />
 
-    <!-- ====== STYLESHEET ====== -->
-    <link rel="stylesheet" href="/Day-2(WEB)/Tugas/assets/css/styles.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
 </head>
 
 <body>
-    <!-- ====== SKIP LINK (Aksesibilitas) ====== -->
     <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
 
-    <!-- ====== HEADER & NAVIGASI ====== -->
+    <!-- HEADER -->
     <header id="site-header" role="banner">
         <div class="header-inner">
             <a href="/" class="logo" aria-label="Kelas Web Deployment — Halaman Utama">
@@ -152,7 +148,7 @@
                     <li><a href="#modules" class="nav-link">Modul</a></li>
                     <li><a href="#features" class="nav-link">Keunggulan</a></li>
                     <li><a href="#faq" class="nav-link">FAQ</a></li>
-                    <li><a href="#registration" class="nav-link nav-cta">Daftar Kelas</a></li>
+                    <li><a href="#registration" class="nav-link nav-cta">Daftar</a></li>
                 </ul>
             </nav>
             <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu navigasi" aria-expanded="false"
@@ -164,7 +160,7 @@
         </div>
     </header>
 
-    <!-- ====== HERO SECTION ====== -->
+    <!-- HERO -->
     <section id="hero" class="hero-section">
         <div class="hero-content">
             <div class="hero-text">
@@ -172,41 +168,40 @@
                     <span class="badge-dot" aria-hidden="true"></span>
                     <span>Pendaftaran Dibuka — Semester Ganjil 2026/2027</span>
                 </div>
-                <h1>Kuasai <span class="gradient-text">Web Deployment</span> & Cloud Infrastructure</h1>
+                <h1>Belajar <span class="gradient-text">Deploy Web</span> dari Nol sampai Live</h1>
                 <p class="hero-description">
-                    Kelas praktikum resmi oleh <strong>Fakultas Ilmu Komputer UMI</strong> & <strong>IC-Lab</strong>.
-                    Pelajari deployment ke Vercel, Netlify, VPS Linux, Docker, Nginx, SSL, dan CI/CD — langsung dari laboratorium.
+                    Kelas praktikum dari <strong>FIKOM UMI</strong> & <strong>IC-Lab</strong>.
+                    14 pertemuan tatap muka — mulai dari push ke Vercel sampai setup VPS sendiri dengan Docker & Nginx.
                 </p>
                 <div class="hero-actions">
                     <a href="#registration" class="btn btn-primary" id="cta-daftar">
-                        <span>Daftar Kelas Sekarang</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <span>Daftar Sekarang</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14M12 5l7 7-7 7" />
                         </svg>
                     </a>
-                    <a href="#modules" class="btn btn-outline" id="cta-silabus">Lihat Silabus Modul</a>
+                    <a href="#modules" class="btn btn-outline" id="cta-silabus">Lihat Modul</a>
                 </div>
             </div>
             <div class="hero-visual">
-                <!-- 3 Logo Institusi: UMI → FIKOM → IC-Lab -->
                 <div class="hero-logos" aria-label="Logo institusi penyelenggara">
                     <div class="hero-logo-item">
-                        <img src="/Day-2(WEB)/Tugas/assets/images/logo-umi.png"
+                        <img src="/assets/images/logo-umi.png"
                             alt="Logo Universitas Muslim Indonesia (UMI) Makassar"
                             width="140" height="160" loading="eager" />
                         <span class="hero-logo-label">UMI</span>
                     </div>
                     <span class="logo-divider" aria-hidden="true"></span>
                     <div class="hero-logo-item">
-                        <img src="/Day-2(WEB)/Tugas/assets/images/logo-fikom.png"
+                        <img src="/assets/images/logo-fikom.png"
                             alt="Logo Fakultas Ilmu Komputer (FIKOM) UMI"
                             width="200" height="80" loading="eager" />
                         <span class="hero-logo-label">FIKOM</span>
                     </div>
                     <span class="logo-divider" aria-hidden="true"></span>
                     <div class="hero-logo-item">
-                        <img src="/Day-2(WEB)/Tugas/assets/images/logo-iclab.png"
+                        <img src="/assets/images/logo-iclab.png"
                             alt="Logo IC-Lab (Integrated Computer Laboratories) UMI"
                             width="140" height="140" loading="eager" />
                         <span class="hero-logo-label">IC-Lab</span>
@@ -215,96 +210,92 @@
             </div>
         </div>
 
-        <!-- Stats Bar -->
         <div class="stats-bar">
             <div class="stat-item">
                 <span class="stat-number" aria-label="Lebih dari 200 mahasiswa terdaftar">200+</span>
-                <span class="stat-label">Mahasiswa Terdaftar</span>
+                <span class="stat-label">Mahasiswa</span>
             </div>
             <div class="stat-item">
                 <span class="stat-number" aria-label="3 Modul praktikum">3</span>
-                <span class="stat-label">Modul Praktikum</span>
+                <span class="stat-label">Modul</span>
             </div>
             <div class="stat-item">
                 <span class="stat-number" aria-label="95 persen tingkat kelulusan">95%</span>
-                <span class="stat-label">Tingkat Kelulusan</span>
+                <span class="stat-label">Lulus</span>
             </div>
             <div class="stat-item">
-                <span class="stat-number" aria-label="Sertifikat resmi FIKOM UMI">Resmi</span>
-                <span class="stat-label">Sertifikat FIKOM UMI</span>
+                <span class="stat-number" aria-label="Sertifikat resmi FIKOM UMI">✓</span>
+                <span class="stat-label">Bersertifikat</span>
             </div>
         </div>
     </section>
 
-    <!-- ====== MODULES / SILABUS SECTION ====== -->
+    <!-- MODUL -->
     <section id="modules" class="modules-section" aria-labelledby="modules-heading">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">Silabus & Kurikulum</span>
-                <h2 id="modules-heading">Modul Pembelajaran</h2>
-                <p class="section-subtitle">Materi praktikum disusun bertahap dari dasar produksi hingga deployment infrastruktur cloud tingkat lanjut.</p>
+                <span class="section-tag">Silabus</span>
+                <h2 id="modules-heading">Apa yang akan kamu pelajari</h2>
+                <p class="section-subtitle">3 modul, 14 pertemuan. Dari bikin halaman HTML sampai deploy ke VPS pakai Docker.</p>
             </div>
 
             <div class="modules-grid">
-                <!-- Module 1 -->
                 <article class="module-card" id="module-1">
                     <div class="module-number" aria-hidden="true">01</div>
                     <div class="module-body">
                         <header>
                             <div class="module-meta">
-                                <span class="module-badge">Fundamental</span>
+                                <span class="module-badge">Dasar</span>
                                 <span class="module-duration">4 Pertemuan</span>
                             </div>
-                            <h3>HTML/CSS Semantik & Production Build</h3>
+                            <h3>HTML/CSS & Production Build</h3>
                         </header>
-                        <p>Bangun fondasi web yang kuat dengan HTML5 semantik, CSS modern (Flexbox & Grid), serta persiapan production build menggunakan bundler dan minification tools.</p>
+                        <p>Fondasi web yang benar — HTML semantik, CSS layout, dan cara menyiapkan project untuk production.</p>
                         <ul class="module-topics">
-                            <li>Struktur HTML5 Semantik untuk SEO</li>
-                            <li>CSS Design System & Responsive Layout</li>
-                            <li>Build Tools & Asset Optimization</li>
-                            <li>Version Control dengan Git & GitHub</li>
+                            <li>HTML5 semantik untuk SEO</li>
+                            <li>Flexbox, Grid, dan responsive design</li>
+                            <li>Build tools & optimasi aset</li>
+                            <li>Git & GitHub dasar</li>
                         </ul>
                     </div>
                 </article>
 
-                <!-- Module 2 -->
                 <article class="module-card" id="module-2">
                     <div class="module-number" aria-hidden="true">02</div>
                     <div class="module-body">
                         <header>
                             <div class="module-meta">
-                                <span class="module-badge">Intermediate</span>
+                                <span class="module-badge">Menengah</span>
                                 <span class="module-duration">4 Pertemuan</span>
                             </div>
-                            <h3>Automated Deployment & CI/CD</h3>
+                            <h3>Deploy Otomatis & CI/CD</h3>
                         </header>
-                        <p>Pelajari deployment otomatis ke platform cloud modern serta bangun pipeline CI/CD untuk deployment yang aman dan efisien.</p>
+                        <p>Push ke GitHub, otomatis live. Belajar pakai Vercel, Netlify, dan GitHub Actions.</p>
                         <ul class="module-topics">
-                            <li>Deploy ke Vercel (Static & SSR)</li>
-                            <li>Deploy ke Netlify (Forms & Functions)</li>
-                            <li>GitHub Actions CI/CD Pipeline</li>
-                            <li>Environment Variables & Secrets</li>
+                            <li>Deploy ke Vercel (static & SSR)</li>
+                            <li>Deploy ke Netlify (forms & functions)</li>
+                            <li>GitHub Actions pipeline</li>
+                            <li>Environment variables & secrets</li>
                         </ul>
                     </div>
                 </article>
 
-                <!-- Module 3 -->
                 <article class="module-card" id="module-3">
                     <div class="module-number" aria-hidden="true">03</div>
                     <div class="module-body">
                         <header>
                             <div class="module-meta">
-                                <span class="module-badge">Advanced</span>
+                                <span class="module-badge">Lanjutan</span>
                                 <span class="module-duration">6 Pertemuan</span>
                             </div>
-                            <h3>VPS & Server Management</h3>
+                            <h3>VPS & Server Sendiri</h3>
                         </header>
-                        <p>Kuasai pengelolaan server VPS Linux untuk hosting web secara mandiri, termasuk konfigurasi keamanan dan sertifikat SSL.</p>
+                        <p>Setup Ubuntu, install Nginx, pasang SSL, jalankan app di Docker — semua dari terminal.</p>
                         <ul class="module-topics">
-                            <li>Setup VPS Ubuntu & SSH Access</li>
-                            <li>Nginx Web Server & Reverse Proxy</li>
-                            <li>Domain, DNS, & SSL Certbot (Let's Encrypt)</li>
-                            <li>Docker Container & Basic Orchestration</li>
+                            <li>Setup VPS Ubuntu & SSH</li>
+                            <li>Nginx web server & reverse proxy</li>
+                            <li>Domain, DNS, & SSL Let's Encrypt</li>
+                            <li>Docker container & orchestration dasar</li>
                         </ul>
                     </div>
                 </article>
@@ -312,30 +303,30 @@
         </div>
     </section>
 
-    <!-- ====== FEATURES / KEUNGGULAN SECTION ====== -->
+    <!-- KEUNGGULAN -->
     <section id="features" class="features-section" aria-labelledby="features-heading">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">Mengapa Kelas Ini?</span>
-                <h2 id="features-heading">Keunggulan Kelas & Fasilitas IC-Lab</h2>
-                <p class="section-subtitle">Belajar langsung di laboratorium dengan fasilitas terbaik dan bimbingan mentor praktisi berpengalaman.</p>
+                <span class="section-tag">Kenapa ikut?</span>
+                <h2 id="features-heading">Yang bikin kelas ini beda</h2>
+                <p class="section-subtitle">Bukan cuma teori. Kamu langsung praktik di lab, dibimbing langsung, dan hasilnya bisa diakses publik.</p>
             </div>
             <div class="features-grid">
                 <div class="feature-card" id="feature-lab">
                     <div class="feature-icon" aria-hidden="true">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <rect x="2" y="3" width="20" height="14" rx="2" />
                             <line x1="8" y1="21" x2="16" y2="21" />
                             <line x1="12" y1="17" x2="12" y2="21" />
                         </svg>
                     </div>
-                    <h3>Lab Server Dedicated</h3>
-                    <p>Praktikum langsung di lab IC-Lab FIKOM UMI dengan koneksi server dedicated & VPS sandbox untuk setiap mahasiswa.</p>
+                    <h3>Lab & Server Sendiri</h3>
+                    <p>Setiap peserta dapat VPS sandbox sendiri di IC-Lab. Bukan simulasi — server sungguhan.</p>
                 </div>
                 <div class="feature-card" id="feature-mentor">
                     <div class="feature-icon" aria-hidden="true">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
                             <circle cx="9" cy="7" r="4" />
@@ -343,147 +334,143 @@
                             <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                         </svg>
                     </div>
-                    <h3>Mentoring Praktisi</h3>
-                    <p>Dibimbing langsung oleh dosen & asisten lab berpengalaman di bidang DevOps dan cloud infrastructure.</p>
+                    <h3>Dibimbing Langsung</h3>
+                    <p>Dosen & asisten lab yang memang kerja di bidang DevOps. Bisa tanya kapan saja selama kelas.</p>
                 </div>
                 <div class="feature-card" id="feature-handson">
                     <div class="feature-icon" aria-hidden="true">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="16 18 22 12 16 6" />
                             <polyline points="8 6 2 12 8 18" />
                         </svg>
                     </div>
-                    <h3>Hands-on Lab Project</h3>
-                    <p>100% praktik langsung. Setiap modul menghasilkan project nyata yang di-deploy ke internet dan bisa diakses publik.</p>
+                    <h3>100% Praktik</h3>
+                    <p>Tiap modul menghasilkan project yang benar-benar live di internet. Bisa langsung masuk portfolio.</p>
                 </div>
                 <div class="feature-card" id="feature-sertifikat">
                     <div class="feature-icon" aria-hidden="true">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="12" cy="8" r="7" />
                             <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
                         </svg>
                     </div>
-                    <h3>Sertifikat Resmi</h3>
-                    <p>Dapatkan Sertifikat Kompetensi resmi dari Fakultas Ilmu Komputer UMI setelah menyelesaikan seluruh modul dan ujian praktikum.</p>
+                    <h3>Sertifikat FIKOM</h3>
+                    <p>Lulus semua modul dan ujian praktikum? Dapat sertifikat kompetensi resmi dari FIKOM UMI.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ====== FAQ SECTION ====== -->
+    <!-- FAQ -->
     <section id="faq" class="faq-section" aria-labelledby="faq-heading">
         <div class="section-container">
             <div class="section-header">
-                <span class="section-tag">Punya Pertanyaan?</span>
-                <h2 id="faq-heading">Pertanyaan yang Sering Diajukan</h2>
-                <p class="section-subtitle">Jawaban atas pertanyaan umum seputar Kelas Web Deployment, jadwal, fasilitas, dan sertifikasi.</p>
+                <span class="section-tag">FAQ</span>
+                <h2 id="faq-heading">Pertanyaan yang sering muncul</h2>
             </div>
 
             <div class="faq-list" id="faq-list">
                 <details class="faq-item" id="faq-1">
                     <summary class="faq-question">
-                        <span>Apa saja yang dipelajari di Kelas Web Deployment?</span>
+                        <span>Materinya apa saja?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </summary>
                     <div class="faq-answer">
-                        <p>Kelas ini mencakup deployment ke platform modern seperti <strong>Vercel</strong> dan <strong>Netlify</strong>,
-                            manajemen <strong>VPS Linux</strong> dengan Ubuntu, konfigurasi web server <strong>Nginx</strong> dan reverse proxy,
-                            setup <strong>domain &amp; SSL</strong> dengan Certbot, serta pipeline <strong>CI/CD</strong> menggunakan GitHub Actions.</p>
+                        <p>Deploy ke <strong>Vercel</strong> dan <strong>Netlify</strong>,
+                            kelola <strong>VPS Linux</strong> (Ubuntu), konfigurasi <strong>Nginx</strong>,
+                            setup <strong>domain & SSL</strong>, dan bikin pipeline <strong>CI/CD</strong> pakai GitHub Actions.</p>
                     </div>
                 </details>
                 <details class="faq-item" id="faq-2">
                     <summary class="faq-question">
-                        <span>Siapa yang bisa mengikuti kelas ini?</span>
+                        <span>Siapa yang boleh ikut?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </summary>
                     <div class="faq-answer">
-                        <p>Kelas terbuka untuk seluruh mahasiswa <strong>FIKOM UMI</strong> dari program studi
-                            <strong>Teknik Informatika</strong> dan <strong>Sistem Informasi</strong>.
-                            Peserta diharapkan sudah memiliki dasar HTML, CSS, dan JavaScript.</p>
+                        <p>Mahasiswa aktif <strong>FIKOM UMI</strong> — Teknik Informatika dan Sistem Informasi.
+                            Syaratnya cuma sudah paham dasar HTML, CSS, dan JavaScript.</p>
                     </div>
                 </details>
                 <details class="faq-item" id="faq-3">
                     <summary class="faq-question">
-                        <span>Apakah peserta akan mendapatkan sertifikat?</span>
+                        <span>Dapat sertifikat?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </summary>
                     <div class="faq-answer">
-                        <p>Ya, setiap peserta yang menyelesaikan seluruh modul dan lulus ujian praktikum akan mendapatkan
-                            <strong>Sertifikat Kompetensi resmi</strong> dari Fakultas Ilmu Komputer UMI dan IC-Lab.</p>
+                        <p>Iya. Kalau kamu selesaikan semua modul dan lulus ujian praktikum, kamu dapat
+                            <strong>Sertifikat Kompetensi</strong> resmi dari FIKOM UMI dan IC-Lab.</p>
                     </div>
                 </details>
                 <details class="faq-item" id="faq-4">
                     <summary class="faq-question">
-                        <span>Di mana dan kapan kelas dilaksanakan?</span>
+                        <span>Kelasnya di mana dan kapan?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </summary>
                     <div class="faq-answer">
-                        <p>Kelas praktikum dilaksanakan secara <strong>tatap muka</strong> di Laboratorium IC-Lab,
-                            Gedung Fakultas Ilmu Komputer, Universitas Muslim Indonesia, Makassar.
-                            Jadwal kelas akan diumumkan setelah masa pendaftaran ditutup.</p>
+                        <p>Tatap muka di <strong>Lab IC-Lab, Gedung FIKOM UMI</strong>, Makassar.
+                            Jadwal pasti diumumkan setelah pendaftaran ditutup.</p>
                     </div>
                 </details>
                 <details class="faq-item" id="faq-5">
                     <summary class="faq-question">
-                        <span>Apakah kelas ini berbayar?</span>
+                        <span>Bayar berapa?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </summary>
                     <div class="faq-answer">
-                        <p>Kelas Web Deployment ini <strong>gratis</strong> untuk mahasiswa aktif FIKOM UMI.
-                            Tidak ada biaya tambahan. Semua fasilitas lab dan materi disediakan oleh IC-Lab.</p>
+                        <p><strong>Gratis</strong> untuk mahasiswa aktif FIKOM UMI.
+                            Semua fasilitas lab dan materi disediakan IC-Lab.</p>
                     </div>
                 </details>
             </div>
         </div>
     </section>
 
-    <!-- ====== REGISTRATION / PENDAFTARAN SECTION ====== -->
+    <!-- PENDAFTARAN -->
     <section id="registration" class="registration-section" aria-labelledby="registration-heading">
         <div class="section-container">
             <div class="registration-card">
                 <div class="registration-content">
-                    <h2 id="registration-heading">Daftar Kelas Web Deployment</h2>
-                    <p>Isi formulir di bawah untuk mendaftarkan diri sebagai peserta Kelas Web Deployment Semester Ganjil 2026/2027.
-                        Kuota terbatas — segera daftarkan diri Anda!</p>
+                    <h2 id="registration-heading">Daftar sekarang</h2>
+                    <p>Isi form di samping untuk mendaftar. Kuota terbatas, jadi jangan ditunda.</p>
                     <div class="registration-info">
                         <div class="info-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
                                 <line x1="16" y1="2" x2="16" y2="6" />
                                 <line x1="8" y1="2" x2="8" y2="6" />
                                 <line x1="3" y1="10" x2="21" y2="10" />
                             </svg>
-                            <span>Pendaftaran: 23 Juli — 15 Agustus 2026</span>
+                            <span>23 Juli — 15 Agustus 2026</span>
                         </div>
                         <div class="info-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                                 <circle cx="12" cy="10" r="3" />
                             </svg>
-                            <span>Laboratorium IC-Lab, FIKOM UMI Makassar</span>
+                            <span>IC-Lab, FIKOM UMI Makassar</span>
                         </div>
                         <div class="info-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <circle cx="12" cy="12" r="10" />
                                 <polyline points="12 6 12 12 16 14" />
                             </svg>
-                            <span>14 Pertemuan × 2 Jam (Tatap Muka)</span>
+                            <span>14 pertemuan × 2 jam</span>
                         </div>
                     </div>
                 </div>
-                <form id="registration-form" class="registration-form" aria-label="Formulir pendaftaran kelas web deployment">
+                <form id="registration-form" class="registration-form" aria-label="Formulir pendaftaran kelas">
                     <div class="form-group">
                         <label for="nama-lengkap">Nama Lengkap</label>
-                        <input type="text" id="nama-lengkap" name="nama" placeholder="Masukkan nama lengkap Anda" required autocomplete="name" />
+                        <input type="text" id="nama-lengkap" name="nama" placeholder="Nama kamu" required autocomplete="name" />
                     </div>
                     <div class="form-group">
-                        <label for="nim-input">NIM (Nomor Induk Mahasiswa)</label>
-                        <input type="text" id="nim-input" name="nim" placeholder="Contoh: 10540001234" required pattern="[0-9]{8,15}" title="NIM harus berupa angka 8–15 digit" />
+                        <label for="nim-input">NIM</label>
+                        <input type="text" id="nim-input" name="nim" placeholder="10540001234" required pattern="[0-9]{8,15}" title="NIM harus angka 8–15 digit" />
                     </div>
                     <div class="form-row">
                         <div class="form-group">
@@ -491,9 +478,9 @@
                             <input type="email" id="email-input" name="email" placeholder="nama@email.com" required autocomplete="email" />
                         </div>
                         <div class="form-group">
-                            <label for="prodi-select">Program Studi</label>
+                            <label for="prodi-select">Prodi</label>
                             <select id="prodi-select" name="prodi" required>
-                                <option value="" disabled selected>Pilih Prodi</option>
+                                <option value="" disabled selected>Pilih</option>
                                 <option value="teknik-informatika">Teknik Informatika</option>
                                 <option value="sistem-informasi">Sistem Informasi</option>
                             </select>
@@ -501,27 +488,26 @@
                     </div>
                     <button type="submit" class="btn btn-primary btn-full" id="submit-registration">
                         <span>Kirim Pendaftaran</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <line x1="22" y1="2" x2="11" y2="13" />
                             <polygon points="22 2 15 22 11 13 2 9 22 2" />
                         </svg>
                     </button>
-                    <p class="form-hint">Data Anda aman dan hanya digunakan untuk keperluan administrasi kelas.</p>
+                    <p class="form-hint">Data kamu aman, hanya untuk administrasi kelas.</p>
                 </form>
             </div>
         </div>
     </section>
 
-    <!-- ====== MAIN CONTENT ID (untuk skip link) ====== -->
     <div id="main-content"></div>
 
-    <!-- ====== TOAST NOTIFICATION ====== -->
+    <!-- TOAST -->
     <div id="toast" class="toast" role="alert" aria-live="polite" aria-atomic="true" hidden>
         <span id="toast-message"></span>
     </div>
 
-    <!-- ====== FOOTER ====== -->
+    <!-- FOOTER -->
     <footer id="site-footer" role="contentinfo">
         <div class="footer-inner">
             <div class="footer-brand">
@@ -529,7 +515,7 @@
                     <span class="logo-icon" aria-hidden="true">&lt;/&gt;</span>
                     <span class="logo-text">Web<span class="logo-accent">Deploy</span></span>
                 </a>
-                <p class="footer-tagline">Kelas praktikum Web Deployment resmi oleh Fakultas Ilmu Komputer UMI & IC-Lab (Integrated Computer Laboratories). Makassar, Sulawesi Selatan.</p>
+                <p class="footer-tagline">Kelas praktikum Web Deployment oleh FIKOM UMI & IC-Lab. Makassar, Sulawesi Selatan.</p>
             </div>
             <div class="footer-links">
                 <div class="footer-col">
@@ -540,7 +526,7 @@
                             <li><a href="#modules">Modul</a></li>
                             <li><a href="#features">Keunggulan</a></li>
                             <li><a href="#faq">FAQ</a></li>
-                            <li><a href="#registration">Pendaftaran</a></li>
+                            <li><a href="#registration">Daftar</a></li>
                         </ul>
                     </nav>
                 </div>
@@ -568,17 +554,16 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Fakultas Ilmu Komputer — Universitas Muslim Indonesia. Hak Cipta Dilindungi.</p>
+            <p>&copy; 2026 Fakultas Ilmu Komputer — Universitas Muslim Indonesia.</p>
             <div class="footer-logos" aria-label="Logo institusi">
-                <img src="/Day-2(WEB)/Tugas/assets/images/logo-umi.png" alt="Logo UMI" width="32" height="36" loading="lazy" />
-                <img src="/Day-2(WEB)/Tugas/assets/images/logo-fikom.png" alt="Logo FIKOM" width="60" height="24" loading="lazy" />
-                <img src="/Day-2(WEB)/Tugas/assets/images/logo-iclab.png" alt="Logo IC-Lab" width="32" height="32" loading="lazy" />
+                <img src="/assets/images/logo-umi.png" alt="Logo UMI" width="32" height="36" loading="lazy" />
+                <img src="/assets/images/logo-fikom.png" alt="Logo FIKOM" width="60" height="24" loading="lazy" />
+                <img src="/assets/images/logo-iclab.png" alt="Logo IC-Lab" width="32" height="32" loading="lazy" />
             </div>
         </div>
     </footer>
 
-    <!-- ====== JAVASCRIPT ====== -->
-    <script src="/Day-2(WEB)/Tugas/assets/js/script.js" defer></script>
+    <script src="/assets/js/script.js" defer></script>
 </body>
 
 </html>
